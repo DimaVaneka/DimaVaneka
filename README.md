@@ -1,39 +1,67 @@
+<div align="center">
+
 # Dmitry Vaneka
 
-### Senior Backend Engineer / Tech Lead
-Node.js · TypeScript · Distributed Systems · Production Reliability
+### Senior Backend Engineer · Hands-on Tech Lead
 
-I build backend systems and take responsibility for how they behave in production. Over 6+ years, I have worked across SaaS, FinTech and distributed infrastructure, combining hands-on development with architecture and technical leadership.
+**I build distributed systems — and own what happens after deployment.**
 
-[LinkedIn](https://www.linkedin.com/in/dmitry-vaneka/) · [Email](mailto:vanekadmitry@gmail.com)
+6+ years across SaaS, FinTech and distributed infrastructure.
 
-## What I bring
+[![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=5FA04E)](https://nodejs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=70A5D9)](https://www.postgresql.org/)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-1F2937?style=flat-square&logo=kubernetes&logoColor=326CE5)](https://kubernetes.io/)
+[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-1F2937?style=flat-square&logo=opentelemetry&logoColor=F5A800)](https://opentelemetry.io/)
 
-- **End-to-end ownership:** work directly with business stakeholders, design APIs and data models, implement and test solutions, then deploy, monitor and improve them.
-- **Reliable distributed processing:** orchestration, asynchronous jobs, idempotency, retries, concurrency control and failure recovery.
-- **Performance grounded in evidence:** profile runtime behavior, tune PostgreSQL queries and use production telemetry to validate changes.
-- **Hands-on technical leadership:** make architecture decisions, review code and mentor engineers into independent ownership.
+[LinkedIn](https://www.linkedin.com/in/dmitry-vaneka/) &nbsp; · &nbsp; [Get in touch](mailto:vanekadmitry@gmail.com)
 
-## Selected outcomes
+</div>
 
-- **5x faster data collection** in a measured deployment, alongside a **5x reduction in database query payloads**.
-- **Reporting reduced from days to minutes** through a self-service tool that enabled accounting staff to work without developer involvement.
-- Mentored a frontend engineer to independently deliver substantial backend tasks **within one month**.
+---
 
-## Engineering toolkit
+## Engineering that reaches production
 
-| Area | Technologies |
+I work directly with business stakeholders, turn requirements into architecture and deliver working software. My responsibility continues through testing, rollout, observability and production support. I combine backend depth with hands-on React/Angular experience and technical leadership.
+
+| Performance | Business automation | Team growth |
+| :--- | :--- | :--- |
+| **5× faster data collection** in one measured deployment, with **5× smaller database query payloads** | Reporting reduced **from days to minutes**, enabling accounting staff to work independently | Mentored a frontend engineer into independently delivering substantial backend tasks **within one month** |
+
+## Where I go deep
+
+**Distributed systems & async processing**  
+Orchestration, queues and background jobs, idempotency, retries, concurrency control and failure recovery.
+
+**Production reliability & performance**  
+PostgreSQL data access, Redis caching, CPU/event-loop profiling, telemetry, incident investigation and validating fixes against production behavior.
+
+**Technical ownership**  
+API and data-model design, architecture decisions, code review, release acceptance and mentoring engineers into independent ownership.
+
+## AI-assisted engineering, with accountable delivery
+
+**Claude Code · Codex · MCP · Agent Skills · Context Engineering**
+
+I turn requirements into specifications and reusable project instructions, delegate implementation to agents and review their output. Cross-agent review, automated tests, Playwright browser automation and live integration checks support validation. I remain responsible for architecture, correctness and production rollout.
+
+<details>
+<summary><strong>Explore my engineering toolkit</strong></summary>
+
+<br/>
+
+| Area | Technologies & practices |
 | :--- | :--- |
-| Backend | TypeScript, JavaScript, Node.js, NestJS, Fastify, Express, REST APIs, WebSockets |
-| Data & messaging | PostgreSQL, Redis, MongoDB, ClickHouse, Elasticsearch, RabbitMQ, Kafka, BullMQ |
-| Infrastructure | Kubernetes, Docker, Helm, CronJobs, AWS, Linux, GitLab CI/CD |
-| Observability & testing | OpenTelemetry, Prometheus, Grafana, Loki, Pyroscope, Jest, Supertest, Playwright, k6 |
-| Frontend & desktop | React, Angular, Electron |
+| **Backend** | TypeScript, JavaScript, Node.js, NestJS, Fastify, Express, REST APIs, OpenAPI, WebSockets |
+| **Data** | PostgreSQL, Redis, MongoDB, ClickHouse, Elasticsearch, TypeORM, Kysely |
+| **Messaging** | RabbitMQ, Kafka, BullMQ; idempotency, retries/backoff, transactional outbox, DLQ |
+| **Infrastructure** | Kubernetes, Docker, Helm, CronJobs, AWS, Linux, GitLab CI/CD |
+| **Observability** | OpenTelemetry, Prometheus, Grafana, Loki, Pyroscope, continuous profiling |
+| **Quality & security** | Jest, Supertest, Playwright, k6; unit/integration/E2E tests; OAuth 2.0, JWT, RBAC, 2FA |
+| **Frontend & desktop** | React, Angular, Electron |
 
-## AI-assisted engineering
+</details>
 
-I use **Claude Code, Codex and MCP** with specification-driven workflows, reusable agent skills and deliberate context management. Cross-agent review, automated tests and live integration checks help validate output. Architecture, acceptance and production rollout remain my responsibility.
+---
 
-## About the code here
-
-Most of my recent engineering work lives in private commercial repositories and is covered by confidentiality agreements. The public repositories here include earlier coursework and learning projects. I can discuss architecture decisions, debugging methods and sanitized examples of production work during interviews.
+**A note on public code:** most of my recent work is in private commercial repositories under confidentiality agreements. Public repositories here include earlier coursework and learning projects. I can walk through architecture trade-offs, debugging approaches and sanitized production examples in interviews.
